@@ -1,1 +1,1 @@
-OpenRDW v1.0
+OpenRDW v1.0. Anything unclear or inaccurate? Please let us know at miaow@buaa.edu.cn
