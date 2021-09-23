@@ -1,1 +1,1 @@
-This is a custom Footer
+OpenRDW v1.0 9/23/2021
