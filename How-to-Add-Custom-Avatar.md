@@ -1,1 +1,1 @@
-To add custom humanoid avatar
+To add custom humanoid avatar model, you need to drag your model to the Assets Folder(like Assets->OpenRDW->Avatars->Models)
