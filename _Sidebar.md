@@ -1,3 +1,4 @@
+* [Home](https://github.com/yaoling1997/OpenRDW/wiki)
 * [Introduction](https://github.com/yaoling1997/OpenRDW/wiki/Introduction)
   * [Architecture](https://github.com/yaoling1997/OpenRDW/wiki/Architecture)
   * [How to Add Custom Avatar](https://github.com/yaoling1997/OpenRDW/wiki/How-to-Add-Custom-Avatar)
