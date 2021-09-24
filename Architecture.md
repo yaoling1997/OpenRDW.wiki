@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://i.loli.net/2021/09/23/9AhTUmxeut6MD5F.png" />
+  <img src="https://raw.githubusercontent.com/yaoling1997/OpenRDW/main/Figures/Architecture.png" />
 </p>
 
 OpenRDW library contains two basic modules, namely _**Redirected Avatars**_ and **_Global Configuration_**. The _**Redirected Avatars**_ module supports multiple user navigation where each redirected avatar is associated with a _**Movement**_ and a _**Redirection**_ component. The _**Global Configuration**_ module defines
