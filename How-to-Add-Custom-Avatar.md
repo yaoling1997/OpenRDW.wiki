@@ -1,1 +1,1 @@
-To add custom humanoid avatar model, you need to drag your model to the Assets Folder(like Assets->OpenRDW->Avatars->Models), set the Animation Type to Humanoid.
+To add custom humanoid avatar model, you need to drag your model to the Assets Folder(like Assets->OpenRDW->Avatars->Models), then switch to Inspector->Rig and set the Animation Type to Humanoid.
