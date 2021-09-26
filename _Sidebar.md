@@ -3,5 +3,5 @@
   * [Architecture](https://github.com/yaoling1997/OpenRDW/wiki/Architecture)
   * [How to Add Custom Avatar](https://github.com/yaoling1997/OpenRDW/wiki/How-to-Add-Custom-Avatar)
   * [Passive Haptics Setting](https://github.com/yaoling1997/OpenRDW/wiki/Architecture)
-  * [How to Record Video](https://github.com/yaoling1997/OpenRDW/wiki/Architecture)
+  * [How to Record Video](https://github.com/yaoling1997/OpenRDW/wiki/How-to-Record-Video)
 * [Roadmap](https://github.com/yaoling1997/OpenRDW/wiki/Roadmap)
