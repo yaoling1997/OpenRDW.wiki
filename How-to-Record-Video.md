@@ -1,0 +1,1 @@
+To record video of walking simulation.
