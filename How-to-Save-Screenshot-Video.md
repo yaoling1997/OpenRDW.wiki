@@ -1,4 +1,4 @@
-To save a screenshot of current game view, the shotcut is S key, and the picture will be saved in `../Project Root/Experiment Results/Screenshots`. You can change the Super Size parameter to get higher resolution of the screenshot.
+To save a screenshot of current game view, the shotcut is S key, and the picture will be saved in `../Project Root/Experiment Results/Screenshots`. You can change the _**Super Size**_ parameter on _**Statistics Logger**_ panel to get higher resolution of the screenshot.
 
 
 
