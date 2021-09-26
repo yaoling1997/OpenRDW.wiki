@@ -1,0 +1,1 @@
+For passive haptics setting
