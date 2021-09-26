@@ -1,3 +1,7 @@
+To save a screenshot of current game view, the shotcut is S key, and the picture will be saved in `../Project Root/Experiment Results/Screenshots`. You can change the Super Size parameter to get higher resolution of the screenshot.
+
+
+
 To record the video of walking simulation, check _**Global Configuration**_ -> _**Analysis**_ -> _**If Export Video**_. 
 
 ![If Export Video](https://github.com/yaoling1997/OpenRDW/blob/main/Figures/Analysis/Analysis%20Export%20Video.png?raw=true)
