@@ -5,3 +5,5 @@ For passive haptics setting, you can check _**Global Configuration**_ -> _**Pass
 When running, the physical target will be shown as a green arrow for each avatar.
 
 ![passive haptics walking demo](https://github.com/yaoling1997/OpenRDW/blob/main/Figures/Passive%20Haptics/passive%20haptics%20walking.png?raw=true)
+
+Additionally, extra data like position error and angle error will be recorded in the final CSV file.
