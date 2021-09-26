@@ -6,7 +6,7 @@ You can set the frame rate of the video on _**Statistics Logger**_ panel.
 
 ![Statistics Logger](https://github.com/yaoling1997/OpenRDW/blob/main/Figures/Analysis/video%20export.png?raw=true)
 
-When running, temporary pictures will be saved in `../Project Root/Experiment Results/TmpPictures` and the video in mp4 format will be converted by ffmpeg and saved in `../Project Root/Experiment Results/Videos`.
+When running, temporary pictures of Camera.current will be saved in `../Project Root/Experiment Results/TmpPictures` and the video in mp4 format will be converted by ffmpeg and saved in `../Project Root/Experiment Results/Videos`.
 
 You can also use the [Recorder](https://docs.unity3d.com/Packages/com.unity.recorder@2.5/manual/index.html) (a Unity package) to record videos. Go to Window->General->Recorder->Recorder Window and record the game view or specified camera by Add Recorder. For more details, you can refer to this [video tutorial](https://www.youtube.com/watch?v=VqW-Fg5VafQ).
 
