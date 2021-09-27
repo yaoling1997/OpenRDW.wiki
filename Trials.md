@@ -1,0 +1,1 @@
+Trials visualize the real and virtual paths walked by avatars. In _**Overview**_ mode, only real walking paths will be shown, the color is the same as the color of each avatar.
