@@ -3,7 +3,7 @@
   * [Architecture](https://github.com/yaoling1997/OpenRDW/wiki/Architecture)
 * [Visualization](https://github.com/yaoling1997/OpenRDW/wiki/Visualization)
   * [How to Add Custom Avatar](https://github.com/yaoling1997/OpenRDW/wiki/How-to-Add-Custom-Avatar)
-  * [Trials](https://github.com/yaoling1997/OpenRDW/wiki/Trials)
+  * [Trails](https://github.com/yaoling1997/OpenRDW/wiki/Trails)
 * [Analysis](https://github.com/yaoling1997/OpenRDW/wiki/Analysis)
   * [How to Record Video](https://github.com/yaoling1997/OpenRDW/wiki/How-to-Record-Video)
 * [Others](https://github.com/yaoling1997/OpenRDW/wiki/Others)
