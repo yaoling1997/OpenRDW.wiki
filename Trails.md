@@ -1,0 +1,1 @@
+Trails visualize the real and virtual paths walked by avatars. In _**Overview**_ mode, only real walking paths will be shown, the color is the same as the color of each avatar. In _**Following**_ mode, both the virtual and real trails of the currently followed avatar will be shown, and the trails of other avatars are temporarily hidden.
