@@ -1,0 +1,1 @@
+If you want to support multiple players' simultaneous operation.
