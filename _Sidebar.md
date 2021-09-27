@@ -5,7 +5,7 @@
   * [How to Add Custom Avatar](https://github.com/yaoling1997/OpenRDW/wiki/How-to-Add-Custom-Avatar)
   * [Trails](https://github.com/yaoling1997/OpenRDW/wiki/Trails)
 * [Analysis](https://github.com/yaoling1997/OpenRDW/wiki/Analysis)
-  * [How to Record Video](https://github.com/yaoling1997/OpenRDW/wiki/How-to-Record-Video)
+  * [How to Save Screenshot_Video](https://github.com/yaoling1997/OpenRDW/wiki/How-to-Save-Screenshot_Video)
 * [Others](https://github.com/yaoling1997/OpenRDW/wiki/Others)
   * [Passive Haptics Setting](https://github.com/yaoling1997/OpenRDW/wiki/Passive-Haptics-Setting)
   * [Shotcut](https://github.com/yaoling1997/OpenRDW/wiki/Shotcut)
