@@ -11,5 +11,5 @@ The _**Statistics Logger**_ mainly controls the parameters relative to data expo
 
 Then you can find the child gameobject _**Redirected Avatar**_, the _**Redirector Choice**_ decides the type of subtle redirection controller and the _**Resetter Choice**_  decides the type of overt redirection controller. The _**Path Seed Choice**_ decides the distribution of waypoints.
 
-After the configuration setting, you can simply press the _**Play**_ button to run the experiment, the statistic results will be automatically saved in 
+After the configuration setting, you can simply press the editor's _**Play**_ button to run the experiment, the statistic results will be automatically saved in 
 `../Project Root/Experiment Results` directory.
