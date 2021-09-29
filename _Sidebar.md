@@ -1,7 +1,7 @@
 * [Home](https://github.com/yaoling1997/OpenRDW/wiki)
 * [Introduction](https://github.com/yaoling1997/OpenRDW/wiki/Introduction)
   * [Architecture](https://github.com/yaoling1997/OpenRDW/wiki/Architecture)
-  * [How to Run Locally](https://github.com/yaoling1997/OpenRDW/wiki/How-to-Run-Locally)
+  * [Setup](https://github.com/yaoling1997/OpenRDW/wiki/Setup)
   * [Network Setting](https://github.com/yaoling1997/OpenRDW/wiki/Network-Setting)
 * [Visualization](https://github.com/yaoling1997/OpenRDW/wiki/Visualization)
   * [How to Add Custom Avatar](https://github.com/yaoling1997/OpenRDW/wiki/How-to-Add-Custom-Avatar)
