@@ -6,7 +6,7 @@ If you want to run real walking experiments by using HMDs, on the script _**Glob
   <img src="https://s3.amazonaws.com/helpsite-uploads/98-hmi7oaiymwbokfv2esyldkcu%2FS3nIJns3FII1466386671170-untitled" width = "600" height = "300" alt="Vive room setting UI"/>
 </p>
 
-The initial position is relative to the actual HMD position, so you need to ask the participants to stand on the right initial positions and press `key R` to start the experiment.<br/>
+The initial position is relative to the actual HMD position, so you need to ask the participants to stand on the right initial positions and press `key R` to start the experiment. The experiment data will start logging and may be different among Pcs<br/>
 The experiment will end after all the participants successfully collect all the waypoints, you can also manually end the experiment by pressing `key Q`.
 
 <p align="center">
