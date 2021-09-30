@@ -1,4 +1,3 @@
-* [Home](https://github.com/yaoling1997/OpenRDW/wiki)
 * [Introduction](https://github.com/yaoling1997/OpenRDW/wiki/Introduction)
   * [Architecture](https://github.com/yaoling1997/OpenRDW/wiki/Architecture)
   * [Basic Setup](https://github.com/yaoling1997/OpenRDW/wiki/Basic-Setup)
