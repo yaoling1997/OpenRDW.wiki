@@ -17,3 +17,7 @@ You can also use the [Recorder](https://docs.unity3d.com/Packages/com.unity.reco
 ![Unity Recorder](https://github.com/yaoling1997/OpenRDW/blob/main/Figures/Analysis/recorder%20window.png?raw=true)
 
 OpenRDW can also export high quality images of walking paths. To enable this feature, you can check the _**Global Configuration**_ -> _**Analysis**_ -> _**If Export Image**_ box. The image will be exported to the `../Project Root/Experiment Results/Graphs` directory.
+
+<p align="center">
+  <img src="https://github.com/yaoling1997/OpenRDW/blob/main/Figures/Analysis/image.png?raw=true" width = "600" height = "600" alt="Exported Image"/>
+</p>
