@@ -3,4 +3,4 @@ We use the unity multiplayer game plugin [Photon Unity Networking 2 - Free](http
 Once you successfully set up this plugin, you can check the `If Networking Mode` box on the _**Global Configuration**_ to enable network synchronization. Also the _**Avatar Num**_ needs to be set to 1 because each player can only control one avatar.<br/>
 In the child gameobject _**Network Manager**_, the `Avatar Id` needs to be specified for each player.<br/>
 
-After all the settings, each player can run its Unity editor. When all the players are connected and ready, you can press the `key R` to start the experiment.
+After all the settings, each player can run its Unity editor. When all the players are connected and ready, you can press the `key R` to start the experiment. The statistic results of each player will be save in his/her local PC respectively.
