@@ -4,7 +4,7 @@
   * [Network Setting](https://github.com/yaoling1997/OpenRDW/wiki/Network-Setting)
   * [HMD Setting](https://github.com/yaoling1997/OpenRDW/wiki/HMD-Setting)
 * [Visualization](https://github.com/yaoling1997/OpenRDW/wiki/Visualization)
-  * [How to Add Custom Avatar](https://github.com/yaoling1997/OpenRDW/wiki/How-to-Add-Custom-Avatar)
+  * [Add Custom Avatar](https://github.com/yaoling1997/OpenRDW/wiki/Add-Custom-Avatar)
   * [Trails](https://github.com/yaoling1997/OpenRDW/wiki/Trails)
 * [Analysis](https://github.com/yaoling1997/OpenRDW/wiki/Analysis)
   * [Save Screenshot_Video_Image](https://github.com/yaoling1997/OpenRDW/wiki/Save-Screenshot_Video_Image)
