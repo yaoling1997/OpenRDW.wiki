@@ -2,7 +2,7 @@ To save a screenshot of current game view, the shotcut is S key, and the picture
 
 
 
-To record the video of walking simulation, check _**Global Configuration**_ -> _**Analysis**_ -> _**If Export Video**_. 
+To record the video of walking simulation, check _**Global Configuration**_ -> _**Analysis**_ -> _**If Export Video**_ box. 
 
 ![If Export Video](https://github.com/yaoling1997/OpenRDW/blob/main/Figures/Analysis/Analysis%20Export%20Video.png?raw=true)
 
@@ -16,3 +16,4 @@ You can also use the [Recorder](https://docs.unity3d.com/Packages/com.unity.reco
 
 ![Unity Recorder](https://github.com/yaoling1997/OpenRDW/blob/main/Figures/Analysis/recorder%20window.png?raw=true)
 
+OpenRDW can also export high quality images of walking paths. To enable this feature, you can check the _**Global Configuration**_ -> _**Analysis**_ -> _**If Export Image**_ box. The image will be exported to the `../Project Root/Experiment Results/Graphs` directory.
