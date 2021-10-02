@@ -1,6 +1,6 @@
 We use the [SteamVR Plugin](https://assetstore.unity.com/packages/tools/integration/steamvr-plugin-32647) for HMD development. Currently we only tested real walking by using the HTC Vive HMD, but we believe it is easy to extend out APIs to support other types of HMDs and will test the compatibility of OpenRDW on other HMDs like Oculus and Pico series.
 
-If you want to run real walking experiments by using HMDs, on the script _**Global Configuration**_, you can simply switch the type of `Movement Controller` to `HMD`. Besides, you need to calibrate the room and make the physical plane align to the real room. For multiple participants redirection, you need to ensure the HMDs were put on the same position and facing the same direction during room settup process.
+If you want to run real walking experiments by using HMDs, on the script _**Global Configuration**_, you can simply switch the type of `Movement Controller` to `HMD`. Besides, you need to calibrate the room and make the physical plane align to the real room. For multiple participants redirection, you can put HMDs on the same position and make them face the same direction during room settup process successively.
 
 <p align="center">
   <img src="https://s3.amazonaws.com/helpsite-uploads/98-hmi7oaiymwbokfv2esyldkcu%2FS3nIJns3FII1466386671170-untitled" width = "600" height = "300" alt="Vive room setting UI"/>
