@@ -1,1 +1,4 @@
-When experiments finish, statistic results will be exported for further analysis.
+When experiments finish, statistic results will be exported for further analysis.<br/>
+Statistic results can be classified into _**Summary Statistics**_ and _**Sampled Metrics**_:<br/>
+_**Summary Statistics**_ record metrics of experiment trials in a .csv file stored in `../Project Root/Experiment Results/../Summary Statistics` directory. For each experiment trial, statistics like redirector, resetter, reset count, distance between resets and injected redirection, etc are recorded for each avatar.<br/>
+_**Sampled Metrics**_ record more specific experiment results of sampling points like `distance to center`, `injected rotation`, etc. You can set the `Sampling Frequency` to control the scale of sampling points. These results will be exported to `../Project Root/Experiment Results/../Sampled Metrics` directory.
