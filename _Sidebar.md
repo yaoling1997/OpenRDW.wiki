@@ -5,6 +5,7 @@
   * [Custom Resetter](https://github.com/yaoling1997/OpenRDW/wiki/Custom-Resetter)
   * [Command Files](https://github.com/yaoling1997/OpenRDW/wiki/Command-Files)
 * [Visualization](https://github.com/yaoling1997/OpenRDW/wiki/Visualization)
+  * [Visualization Mode](https://github.com/yaoling1997/OpenRDW/wiki/Visualization-Mode)
   * [Custom Avatar](https://github.com/yaoling1997/OpenRDW/wiki/Custom-Avatar)
   * [Virtual Environment](https://github.com/yaoling1997/OpenRDW/wiki/Virtual-Environment)
   * [Trails](https://github.com/yaoling1997/OpenRDW/wiki/Trails)
