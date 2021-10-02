@@ -3,7 +3,7 @@
   * [Basic Setup](https://github.com/yaoling1997/OpenRDW/wiki/Basic-Setup)
   * [Custom Redirector](https://github.com/yaoling1997/OpenRDW/wiki/Custom-Redirector)
   * [Custom Resetter](https://github.com/yaoling1997/OpenRDW/wiki/Custom-Resetter)
-  * [Basic Setup](https://github.com/yaoling1997/OpenRDW/wiki/Basic-Setup)
+  * [Command Files](https://github.com/yaoling1997/OpenRDW/wiki/Command-Files)
 * [Visualization](https://github.com/yaoling1997/OpenRDW/wiki/Visualization)
   * [Custom Avatar](https://github.com/yaoling1997/OpenRDW/wiki/Custom-Avatar)
   * [Virtual Environment](https://github.com/yaoling1997/OpenRDW/wiki/Virtual-Environment)
