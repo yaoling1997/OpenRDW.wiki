@@ -7,6 +7,7 @@
   * [Add Custom Avatar](https://github.com/yaoling1997/OpenRDW/wiki/Add-Custom-Avatar)
   * [Trails](https://github.com/yaoling1997/OpenRDW/wiki/Trails)
 * [Analysis](https://github.com/yaoling1997/OpenRDW/wiki/Analysis)
+  * [Statistic Results](https://github.com/yaoling1997/OpenRDW/wiki/Statistic-Results)
   * [Save Screenshot_Video_Image](https://github.com/yaoling1997/OpenRDW/wiki/Save-Screenshot_Video_Image)
 * [Others](https://github.com/yaoling1997/OpenRDW/wiki/Others)
   * [Passive Haptics Setting](https://github.com/yaoling1997/OpenRDW/wiki/Passive-Haptics-Setting)
