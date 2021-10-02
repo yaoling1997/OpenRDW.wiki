@@ -1,0 +1,2 @@
+To add a custom virtual environment, you can simply drag your environment gameobject below the _**OpenRDW**_ -> _**Virtual World**_ gameobject and check _**Global Configuration**_ -> _**Tracking Space**_ -> `Virtual World Visible`.<br/>
+An exaple _**Maze**_ environment is initially attached to the  _**Virtual World**_ gameobject, you can simply replace it with your custom virtual environment.
