@@ -5,6 +5,7 @@
   * [HMD Setting](https://github.com/yaoling1997/OpenRDW/wiki/HMD-Setting)
 * [Visualization](https://github.com/yaoling1997/OpenRDW/wiki/Visualization)
   * [Add Custom Avatar](https://github.com/yaoling1997/OpenRDW/wiki/Add-Custom-Avatar)
+  * [Add Virtual Environment](https://github.com/yaoling1997/OpenRDW/wiki/Add-Virtual-Environment)
   * [Trails](https://github.com/yaoling1997/OpenRDW/wiki/Trails)
 * [Analysis](https://github.com/yaoling1997/OpenRDW/wiki/Analysis)
   * [Statistic Results](https://github.com/yaoling1997/OpenRDW/wiki/Statistic-Results)
