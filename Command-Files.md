@@ -1,0 +1,1 @@
+OpenRDW can load single or multiple command files for fast batch testing.
