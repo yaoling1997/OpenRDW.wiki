@@ -1,4 +1,4 @@
-For passive haptics setting, you can check _**Global Configuration**_ -> _**Passive Haptics**_ -> _**If Passive Haptics**_. You also need to set the _**Physical Target Transforms**_ in advance, and each target responds to a specified avatar with the same id number. Therefore, the number of the targets should be no fewer than the number of avatars.
+For passive haptics setting, you can check _**Global Configuration**_ -> _**Passive Haptics**_ -> `Passive Haptics`. You also need to set the _**Physical Target Transforms**_ in advance, and each target responds to a specified avatar with the same id number. Therefore, the number of the targets should be no fewer than the number of avatars.
 
 ![Passive Haptics Setting](https://github.com/yaoling1997/OpenRDW/blob/main/Figures/Passive%20Haptics/Passive%20Haptics.png?raw=true)
 
