@@ -68,4 +68,4 @@ Value == 2: Multiple obstacles.<br/>
 
 `Reset_Trigger_Buffer = Value`: The buffer width used to trigger a reset<br/>
 
-`end`: Indicate this is the end of a experiment trial<br/>
+`End`: Indicate this is the end of a experiment trial<br/>
