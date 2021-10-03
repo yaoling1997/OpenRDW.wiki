@@ -13,6 +13,7 @@ Value == ThomasAPF: The APF based method implemented according to [A general rea
 Value == MessingerAPF: The APF based method implemented according to [Effects of tracking area shape and size on artificial potential field redirected walking](https://www.cs.purdue.edu/cgvlab/courses/490590VR/notes/VRLocomotion/MultiuserRedirectedWalking/TrackingAreaShapeSizeEffects2019.pdf);<br/>
 Value == DynamicAPF: The APF based method implemented according to [Dynamic artificial potential fields for multi-user redirected walking](https://ieeexplore.ieee.org/abstract/document/9089569);<br/>
 Value == DeepLearning: The reinforcement-learning based method implemented according to [A steering algorithm for redirected walking using reinforcement learning](https://tabithapeck.com/wp-content/uploads/2020/04/tvcg-strauss-2973060-x.pdf).<br/>
+Value == PassiveHapticAPF: The APF based passive haptic method implemented according to [A general reactive algorithm for redirected walking using artificial potential functions](http://www.jeraldthomas.com/files/thomas2019general.pdf).<br/>
 
 `Resetter = Value`: The overt redirection controller of this avatar, <br/>
 Value == Null: The no redirection method, the avatar will stop when a collision is triggered;<br/>
