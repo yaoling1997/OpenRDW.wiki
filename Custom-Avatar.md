@@ -7,3 +7,5 @@ Then drag it to the **Avatar Prefabs** slot and change **Avatar Prefab Id**.
 ![](https://github.com/yaoling1997/OpenRDW/blob/main/Figures/avatar/DragModel.gif?raw=true)
 
 You can also replace the default walking animation with your custom animation clips in `AvatarAnimationController`.
+
+![](https://github.com/yaoling1997/OpenRDW/blob/main/Figures/avatar/AnimatorController.png?raw=true)
