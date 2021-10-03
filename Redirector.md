@@ -1,4 +1,9 @@
 Redirectors are subtle redirection controllers which imperceptibly manipulate users away from potential collsions.<br/>
+
+<p align="center">
+  <img src="https://github.com/yaoling1997/OpenRDW/blob/main/Figures/Walking/subtle%20redirection.gif?raw=true" />
+</p>
+
 You can go to _**OpenRDW**_ -> _**Redirected Avatar**_ -> _**Redirection Manager**_ -> _**Redirector Choice**_ to specify the redirector by UI or write the redirector type in a [command file](https://github.com/yaoling1997/OpenRDW/wiki/Command-Files).<br/>
 Existing redirector scripts are saved in `..\Assets\OpenRDW\Scripts\Redirection\Redirectors` directory.<br/>
 
