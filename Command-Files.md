@@ -28,5 +28,5 @@ Value == Sawtooth: the Sawtooth path which simulates the user walking in a sawto
 Value == Circle: the Circle path which represents circular walking trajectory;<br/>
 Value == FigureEight: the Figure Eight path which simulates a user walking along a figure of eight which consists of two tangent circles with the same
 size;<br/>
-Value == FilePath: load the custom walking path from a local file;<br/>
-Value == RealUserPath: load the real user walking path from a local file, the dynamic walking speed will be calculated.<br/>
+Value == FilePath: load the custom walking path from a local file indicated by `WaypointsFilePath`;<br/>
+Value == RealUserPath: load the real user walking path from a local file, the dynamic walking speed will be calculated according to the `waypoints file` and the `sampling intervals file`.<br/>
